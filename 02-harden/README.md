@@ -3,7 +3,7 @@
 ## Introducción
 
 Este proyecto documenta el proceso de reinstalación y endurecimiento
-(*hardening*) de un servidor doméstico basado en Raspberry Pi. El equipo había
+(*hardening*) de un servidor doméstico basado en Raspberry Pi 4. El equipo había
 permanecido expuesto a Internet durante un periodo prolongado, por lo que su
 integridad no podía darse por garantizada.
 
